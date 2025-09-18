@@ -1,7 +1,7 @@
-EasyGetYourColor - Support & Help
-📧 Contact Support
-Email: EasyGetYourColor999@gmail.com
-Response Time: We typically respond within 24-48 hours
+# EasyGetYourColor - Support & Help
+## 📧 Contact Support
+### Email: EasyGetYourColor999@gmail.com
+**Response Time: We typically respond within 24-48 hours
 If you need immediate assistance, please email us with:
 Your device model and iOS version
 A description of the problem
@@ -65,4 +65,4 @@ Camera access: To take photos for color extraction
 Photo Library access: To select images from your library
 We respect your privacy and do not collect or store your personal data or images.
 Thank you for using EasyGetYourColor!
-We're committed to providing the best color extraction experience. Your feedback helps us improve the app for everyone.
+We're committed to providing the best color extraction experience. Your feedback helps us improve the app for everyone.**
